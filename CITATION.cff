@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code in your research, please cite the accompanying paper."
+title: "Complete two-loop six-point nonplanar massless integrals"
+type: dataset
+license: MIT
+repository-code: "https://github.com/Alice-Shimada/2l6pnp-release"
+authors:
+  - family-names: "Liu"
+    given-names: "Yuanche"
+  - family-names: "Matijasic"
+    given-names: "Antonela"
+  - family-names: "Wu"
+    given-names: "Yu"
+  - family-names: "Yang"
+    given-names: "Zihua"
+  - family-names: "Zhang"
+    given-names: "Yang"
+preferred-citation:
+  type: article
+  title: "Complete two-loop six-point nonplanar massless integrals"
+  authors:
+    - family-names: "Liu"
+      given-names: "Yuanche"
+    - family-names: "Matijasic"
+      given-names: "Antonela"
+    - family-names: "Wu"
+      given-names: "Yu"
+    - family-names: "Yang"
+      given-names: "Zihua"
+    - family-names: "Zhang"
+      given-names: "Yang"
+  year: 2026
+  notes: "arXiv:XXXX.XXXXX [hep-th] (to appear)"
