@@ -125,7 +125,7 @@ All expressions satisfy `FreeQ[expr, _Association] === True`.
 
 ## Conventions
 
-- **Dimensional regularization**: Loop momenta are in $D = 4 - 2\epsilon$; external momenta $p_1,\dots,p_6$ are strictly four-dimensional, massless ($p_i^2 = 0$), and outgoing ($\sum_{i=1}^6 p_i = 0$) with Minkowski metric $\eta = \operatorname{diag}(+1,-1,-1,-1)$.
+- **Dimensional regularization**: Loop momenta are in $D = 4 - 2\epsilon$; external momenta $p_1,\dots,p_6$ are strictly four-dimensional, massless ($p_i^2 = 0$), and outgoing ($\sum_{i=1}^6 p_i = 0$) with Minkowski metric $\eta = \mathrm{diag}(+1,-1,-1,-1)$.
 - **Normalization & prescription**: Boundary tables at $P_A$ include the standard $e^{2\gamma_E\epsilon}$ measure factor in the expansion $J_i(P_A,\epsilon) = \sum_{w=0}^4 \epsilon^w b_{i,w} + \mathcal{O}(\epsilon^5)$. Propagators carry Feynman $+i0$, so $\log(-s - i0) = \log|s| - i\pi\,\Theta(s)$. Endpoint radicals use principal values ($-\pi < \arg z \le \pi$).
 - **Kinematics notation**: `sp[q]` $= q^2$, `sp[q, r]` $= q\cdot r$, `s[i, j]` $= (p_i+p_j)^2 = 2 p_i\cdot p_j$, `s[i, j, k]` $= (p_i+p_j+p_k)^2$, `Gram[A, B]` $= \det(2 A_i\cdot B_j)$, `eps4[i, j, k, l]` $= 4i\det(p_i, p_j, p_k, p_l)$, and `prop[k]` is the $k$-th squared propagator in `propagators.m`.
 - **Canonical DE**: $\mathrm{d}J_F = \epsilon \Bigl(\sum_{\alpha=1}^{M_F} R_\alpha^F \,\mathrm{d}\log L_\alpha^F\Bigr) J_F$, where $L_\alpha^F$ is `DE_letters.m[[alpha]]` and $R_\alpha^F$ is `DE_matrices.m[[alpha]]`.
