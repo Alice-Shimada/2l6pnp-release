@@ -214,17 +214,8 @@ NUMPOLYLOG_PATH=/path/to/NumPolyLog.m wolframscript -file verify_release.wls
 If you use these results in your research, please cite:
 
 ```bibtex
-@article{Liu:2026xxx,
-  author        = {Liu, Yuanche and Matijasic, Antonela and Wu, Yu and Yang, Zihua and Zhang, Yang},
-  title         = {Complete two-loop six-point nonplanar massless integrals},
-  year          = {2026},
-  eprint        = {XXXX.XXXXX},
-  archivePrefix = {arXiv},
-  primaryClass  = {hep-th}
-}
-```
 
-See also [`CITATION.cff`](CITATION.cff).
+```
 
 ## License
 
